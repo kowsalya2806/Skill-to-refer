@@ -1,0 +1,36 @@
+import { VERIFICATION_STATUS } from '../utils/constants';
+
+export const initialCertificates = [
+  {
+    id: 'cert-01',
+    candidateId: 'usr-cand-01',
+    name: 'Meta Frontend Developer Professional Certificate',
+    issuer: 'Coursera / Meta',
+    issueDate: '2025-11-15',
+    certificateId: 'META-FE-994821',
+    verificationUrl: 'https://coursera.org/verify/professional-cert/META-FE-994821',
+    fileName: 'meta-frontend-professional.pdf',
+    fileType: 'application/pdf',
+    status: VERIFICATION_STATUS.APPROVED,
+    verifiedBy: 'Sarah Chen (Google)',
+    verifiedAt: '2026-01-18T10:00:00Z',
+    notes: 'Verified against Coursera credential registry. Demonstrates advanced React, component testing, and web development fundamentals.',
+    createdAt: '2026-01-15T12:00:00Z',
+  },
+  {
+    id: 'cert-02',
+    candidateId: 'usr-cand-01',
+    name: 'AWS Certified Developer – Associate',
+    issuer: 'Amazon Web Services',
+    issueDate: '2025-08-20',
+    certificateId: 'AWS-DEV-772190',
+    verificationUrl: 'https://aws.amazon.com/verification/AWS-DEV-772190',
+    fileName: 'aws-certified-developer.png',
+    fileType: 'image/png',
+    status: VERIFICATION_STATUS.PENDING,
+    verifiedBy: null,
+    verifiedAt: null,
+    notes: 'Submitted for referrer verification.',
+    createdAt: '2026-02-01T15:30:00Z',
+  },
+];

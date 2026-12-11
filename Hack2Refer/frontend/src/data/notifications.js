@@ -1,0 +1,32 @@
+export const initialNotifications = [
+  {
+    id: 'notif-01',
+    userId: 'usr-cand-01',
+    title: 'Referral Request Approved!',
+    message: 'Sarah Chen approved your referral request for Senior Frontend Engineer at Google. You can now proceed to simulated payment.',
+    type: 'success',
+    link: '/candidate/referral-tracking',
+    read: false,
+    createdAt: '2026-02-22T09:15:00Z',
+  },
+  {
+    id: 'notif-02',
+    userId: 'usr-cand-01',
+    title: 'Assessment Passed',
+    message: 'Congratulations! You scored 100% on the React Architecture & TypeScript Technical Assessment.',
+    type: 'info',
+    link: '/candidate/technical-assessment',
+    read: true,
+    createdAt: '2026-02-21T14:30:00Z',
+  },
+  {
+    id: 'notif-03',
+    userId: 'usr-cand-01',
+    title: 'Certificate Verified',
+    message: 'Your Meta Frontend Developer Professional Certificate was verified and approved by Sarah Chen.',
+    type: 'info',
+    link: '/candidate/my-certificates',
+    read: true,
+    createdAt: '2026-02-18T10:00:00Z',
+  },
+];
